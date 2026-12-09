@@ -1,0 +1,1 @@
+{"can_top_up":true,"entry_price":3000,"equity_usd":3000,"expected_price_change_pct":-5,"funding_rate_pct_per_8h":0.03,"horizon_days":7,"index_price":2895,"maintenance_margin_pct":1,"mark_price":2900,"position_notional_usd":20000,"side":"long","symbol":"ETH-PERP","venue":"ExamplePerp","venue_audited":true}

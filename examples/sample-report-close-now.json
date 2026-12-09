@@ -1,0 +1,64 @@
+{
+  "venue": "MoonPerp",
+  "symbol": "MOON-PERP",
+  "side": "long",
+  "score": 0,
+  "verdict": "CLOSE NOW",
+  "hard_blockers": [
+    "At the expected -10.0% move, projected equity $-3,000.00 hits maintenance margin $1,250.00 \u2014 that move liquidates the position.",
+    "Funding over 30d ($5,400.00) alone consumes all equity ($2,000.00)."
+  ],
+  "flags": [
+    {
+      "code": "liq_distance_critical",
+      "deduction": 35,
+      "message": "Liquidation is only 1.5% away \u2014 one wick ends it."
+    },
+    {
+      "code": "leverage_extreme",
+      "deduction": 20,
+      "message": "Effective leverage 25.0x."
+    },
+    {
+      "code": "funding_bleed_heavy",
+      "deduction": 20,
+      "message": "Funding bleeds $5,400.00 over 30d (270.0% of equity, ~131.4% APR)."
+    },
+    {
+      "code": "funding_rate_extreme",
+      "deduction": 10,
+      "message": "Funding rate +0.1200%/8h is extreme and you are paying it."
+    },
+    {
+      "code": "mark_deviation_high",
+      "deduction": 15,
+      "message": "Mark price deviates 1.27% from index \u2014 liquidation uses mark, not index."
+    },
+    {
+      "code": "venue_unaudited",
+      "deduction": 15,
+      "message": "Venue/contracts are not audited."
+    },
+    {
+      "code": "no_top_up",
+      "deduction": 10,
+      "message": "No spare funds to top up margin."
+    }
+  ],
+  "green_flags": [],
+  "unknown_facts": [],
+  "math": {
+    "effective_leverage": 25.0,
+    "maintenance_margin_usd": 1250.0,
+    "liquidation_distance_pct": 1.5,
+    "approx_liquidation_price": 0.788,
+    "unrealized_pnl_pct_vs_entry": -20.0,
+    "projected_equity_usd": -3000.0,
+    "projected_liquidation_distance_pct": -8.5,
+    "funding_paying": true,
+    "funding_signed_usd_over_horizon": -5400.0,
+    "funding_pct_of_equity_over_horizon": 270.0,
+    "funding_apr_pct": 131.4,
+    "mark_index_deviation_pct": 1.2658
+  }
+}

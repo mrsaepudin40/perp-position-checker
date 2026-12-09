@@ -1,0 +1,1 @@
+{"can_top_up":true,"entry_price":90000,"equity_usd":5000,"expected_price_change_pct":-10,"funding_rate_pct_per_8h":-0.01,"horizon_days":30,"index_price":94950,"maintenance_margin_pct":0.5,"mark_price":95000,"position_notional_usd":10000,"side":"long","symbol":"BTC-PERP","venue":"ExamplePerp","venue_audited":true}

@@ -1,0 +1,30 @@
+{
+  "venue": "ExamplePerp",
+  "symbol": "BTC-PERP",
+  "side": "long",
+  "score": 100,
+  "verdict": "HOLD",
+  "hard_blockers": [],
+  "flags": [],
+  "green_flags": [
+    "Liquidation is 49.5% away.",
+    "Effective leverage 2.0x.",
+    "You receive funding: +$90.00 over 30d at the current rate.",
+    "Mark/index deviation only 0.05%."
+  ],
+  "unknown_facts": [],
+  "math": {
+    "effective_leverage": 2.0,
+    "maintenance_margin_usd": 50.0,
+    "liquidation_distance_pct": 49.5,
+    "approx_liquidation_price": 47975.0,
+    "unrealized_pnl_pct_vs_entry": 5.56,
+    "projected_equity_usd": 4000.0,
+    "projected_liquidation_distance_pct": 39.5,
+    "funding_paying": false,
+    "funding_signed_usd_over_horizon": 90.0,
+    "funding_pct_of_equity_over_horizon": 1.8,
+    "funding_apr_pct": 10.95,
+    "mark_index_deviation_pct": 0.0527
+  }
+}

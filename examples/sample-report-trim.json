@@ -1,0 +1,48 @@
+{
+  "venue": "ExamplePerp",
+  "symbol": "ETH-PERP",
+  "side": "long",
+  "score": 65,
+  "verdict": "TRIM",
+  "hard_blockers": [],
+  "flags": [
+    {
+      "code": "liq_distance_moderate",
+      "deduction": 15,
+      "message": "Liquidation is 14.0% away."
+    },
+    {
+      "code": "leverage_elevated",
+      "deduction": 10,
+      "message": "Effective leverage 6.7x."
+    },
+    {
+      "code": "funding_cost",
+      "deduction": 5,
+      "message": "Funding costs $126.00 over 7d (4.2% of equity)."
+    },
+    {
+      "code": "projected_moderate",
+      "deduction": 5,
+      "message": "After the expected -5.0% move, liquidation would be 9.0% away."
+    }
+  ],
+  "green_flags": [
+    "Mark/index deviation only 0.17%."
+  ],
+  "unknown_facts": [],
+  "math": {
+    "effective_leverage": 6.67,
+    "maintenance_margin_usd": 200.0,
+    "liquidation_distance_pct": 14.0,
+    "approx_liquidation_price": 2494.0,
+    "unrealized_pnl_pct_vs_entry": -3.33,
+    "projected_equity_usd": 2000.0,
+    "projected_liquidation_distance_pct": 9.0,
+    "funding_paying": true,
+    "funding_signed_usd_over_horizon": -126.0,
+    "funding_pct_of_equity_over_horizon": 4.2,
+    "funding_apr_pct": 32.85,
+    "mark_index_deviation_pct": 0.1727
+  }
+}
